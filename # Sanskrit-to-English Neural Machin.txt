@@ -1,0 +1,166 @@
+# Sanskrit-to-English Neural Machine Translation
+
+## Course Information
+
+- **Course:** Natural Language Understanding (NLU)
+- **Programme:** M.Tech in Artificial Intelligence
+- **Institute:** Indian Institute of Technology Jodhpur
+- **Student:** Amit Prakash
+- **Roll Number:** G25AIT1228
+
+---
+
+## Project Overview
+
+This project implements a **Neural Machine Translation (NMT)** system for translating **Sanskrit sentences into English** using a custom Sequence-to-Sequence (Seq2Seq) architecture developed in **PyTorch**.
+
+The model was implemented and trained using **Google Colab** and follows an encoder-decoder framework enhanced with the **Bahdanau Attention Mechanism**.
+
+---
+
+## Model Architecture
+
+The proposed translation model consists of:
+
+- Bidirectional LSTM (BiLSTM) Encoder
+- Bahdanau Attention Mechanism
+- LSTM Decoder
+- Sequence-to-Sequence (Seq2Seq) Architecture
+
+---
+
+## Technologies Used
+
+- Python 3
+- PyTorch
+- Google Colab
+- Pandas
+- NumPy
+- Matplotlib
+
+---
+
+## Dataset
+
+The bilingual Sanskrit-English dataset contains parallel sentence pairs.
+
+| Dataset | Samples |
+|----------|---------|
+| Training | 10,000 |
+| Validation | 1,000 |
+| Testing | 1,000 |
+
+The dataset is loaded from Google Drive and preprocessed before training.
+
+---
+
+## Data Preprocessing
+
+The preprocessing pipeline includes:
+
+- Text cleaning
+- Lowercasing English sentences
+- Word-level tokenization
+- Vocabulary construction
+- Integer encoding
+- Dynamic sequence padding
+- DataLoader preparation
+
+---
+
+## Training Configuration
+
+| Parameter | Value |
+|-----------|-------|
+| Framework | PyTorch |
+| Platform | Google Colab |
+| Encoder | BiLSTM |
+| Decoder | LSTM |
+| Attention | Bahdanau |
+| Embedding Dimension | 256 |
+| Hidden Dimension | 512 |
+| Encoder Layers | 2 |
+| Batch Size | 32 |
+| Optimizer | Adam |
+| Learning Rate | 0.001 |
+| Dropout | 0.30 |
+| Loss Function | Cross Entropy Loss |
+| Epochs | 20 |
+| Teacher Forcing Ratio | 0.5 |
+
+---
+
+## Repository Structure
+
+```
+sanskrittoenglish/
+│
+├── Sanskrit_to_English_NMT.ipynb
+├── Report.pdf
+├── submission.csv
+├── loss_history.csv
+├── README.md
+│
+├── figures/
+│   └── training_validation_loss.png
+│
+└── data/
+    ├── train_sa_10000.csv
+    ├── train_en_10000.csv
+    ├── dev_sa_1000.csv
+    ├── dev_en_1000.csv
+    ├── test_sa_1000.csv
+    └── test_en_1000.csv
+```
+
+> **Note:** Include the `data/` directory only if you have permission to redistribute the dataset. Otherwise, mention that the dataset should be placed in this location before running the notebook.
+
+---
+
+## How to Run
+
+1. Clone or download this repository.
+2. Open the notebook in Google Colab or Jupyter Notebook.
+3. Mount Google Drive (if using Colab).
+4. Place the dataset in the appropriate directory.
+5. Install the required Python packages.
+6. Run the notebook cells sequentially.
+
+---
+
+## Output
+
+The project produces:
+
+- Trained Seq2Seq translation model
+- Training and validation loss history
+- Translation predictions
+- `submission.csv` for evaluation
+
+---
+
+## Future Improvements
+
+Possible extensions include:
+
+- Transformer-based neural machine translation
+- Beam search decoding
+- Subword tokenization (BPE)
+- Hyperparameter optimization
+- Larger bilingual datasets
+- Additional evaluation using BLEU and BERTScore
+
+---
+
+## Acknowledgement
+
+This project was completed as part of the **Natural Language Understanding (NLU)** course in the **M.Tech (Artificial Intelligence)** programme at **Indian Institute of Technology Jodhpur**.
+
+---
+
+## Author
+
+**Amit Prakash**  
+M.Tech (Artificial Intelligence)  
+Indian Institute of Technology Jodhpur  
+Roll Number: **G25AIT1228**
